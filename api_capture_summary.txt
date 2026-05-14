@@ -1,0 +1,683 @@
+# Endpoints capturados (resumen)
+
+Total entradas capturadas: 1357
+Endpoints únicos: 131
+
+## GET https://100.20.58.101/is
+  · llamadas: 3
+  · status:   [200]
+  · query:    cb=1778183797144
+
+## GET https://18.210.229.244/is
+  · llamadas: 3
+  · status:   [200]
+  · query:    cb=1778183838619
+
+## GET https://3.212.39.155/is
+  · llamadas: 1
+  · status:   [200]
+  · query:    cb=1778183799161
+
+## GET https://35.85.84.151/is
+  · llamadas: 1
+  · status:   [200]
+  · query:    cb=1778183837118
+
+## GET https://52.22.50.55/is
+  · llamadas: 1
+  · status:   [200]
+  · query:    cb=1778183862026
+
+## GET https://52.71.121.170/is
+  · llamadas: 1
+  · status:   [200]
+  · query:    cb=1778183835288
+
+## GET https://54.156.2.105/is
+  · llamadas: 1
+  · status:   [200]
+  · query:    cb=1778183829346
+
+## GET https://a.quora.com/qevents.js
+  · llamadas: 3
+  · status:   [200]
+
+## GET https://analytics.tiktok.com/api/v2/monitor
+  · llamadas: 6
+  · status:   [200]
+  · query:    analytics_message=eyJtZXRyaWNfbmFtZSI6ImlkZW50aWZ5X2luaXRfZW5kIiwicGl4ZWxfY29kZSI6IkMzUkNFTUc0QzNTMlFJT1VVTDlHIiwicGxhdGZvcm0iOjAsImFwcF9uYW1lIjoiZXh0ZXJuYWwiLCJuZXRfdHlwZSI6IjRnIiwicGxhY2VtZW50Ijoibm
+
+## GET https://analytics.tiktok.com/api/v2/pixel
+  · llamadas: 1
+  · status:   [200]
+  · query:    analytics_message=eyJldmVudCI6IlBhZ2V2aWV3IiwiZXZlbnRfaWQiOiIiLCJtZXNzYWdlX2lkIjoibWVzc2FnZUlkLTE3NzgxODM4MjkzNjAtNzg0NjI3MzI3NDYzMC1DM1JDRU1HNEMzUzJRSU9VVUw5RyIsImlzX29uc2l0ZSI6ZmFsc2UsInRpbWVzdGFtcC
+
+## GET https://analytics.tiktok.com/i18n/pixel/events.js
+  · llamadas: 3
+  · status:   [200]
+  · query:    sdkid=C3RCEMG4C3S2QIOUUL9G&lib=ttq
+
+## GET https://api.iterable.com/api/embedded-messaging/messages
+  · llamadas: 3
+  · status:   [200]
+  · query:    platform=Web&sdkVersion=1.2.0&packageName=booksy.com&email=info%40helloseosem.com
+  · keys:     ['placements']
+  · preview:  {"placements": []}
+
+## GET https://app.link/_r
+  · llamadas: 3
+  · status:   [200]
+  · query:    sdk=web2.87.1&_t=1580985734563851813&branch_key=key_live_emjHTeST5RbP6nKkouD3OhgnuxbzVHDY&callback=branch_callback__0
+
+## GET https://bat.bing.com/action/0
+  · llamadas: 3
+  · status:   [204]
+  · query:    ti=343124268&tm=gtm002&Ver=2&mid=8a81c20c-a197-49d9-94fe-ce74e18ef646&bo=3&sid=70b5f1004a3911f195e1a9396a2117b4&vid=70b5d1e04a3911f1b15fdb925ea27dd7&vids=0&msclkid=N&gtm_tag_source=1&pi=918639831&lg=e
+
+## GET https://bat.bing.com/bat.js
+  · llamadas: 3
+  · status:   [200]
+
+## GET https://bat.bing.com/p/action/343124268.js
+  · llamadas: 3
+  · status:   [200]
+
+## GET https://booksy.com/loyalty-card-service/v1/loyalty-cards/es/75868
+  · llamadas: 1
+  · status:   [200]
+  · query:    page=1&per_page=20&sort=created_at,desc&customer_core_id=13236863
+  · keys:     ['data', 'count', 'page', 'per_page']
+  · preview:  {"data": [], "count": 0, "page": 1, "per_page": 10}
+
+## GET https://booksy.com/pro/es-es/75868/calendar
+  · llamadas: 3
+  · status:   [200]
+  · query:    date=2026-05-07&view=day&staffers=working
+
+## GET https://booksy.com/pro/version.txt
+  · llamadas: 3
+  · status:   [200]
+
+## GET https://cdn.branch.io/branch-latest.min.js
+  · llamadas: 3
+  · status:   [200]
+
+## GET https://consent.cookiebot.com/Scripts/widgetIcon.min.js
+  · llamadas: 3
+  · status:   [200]
+
+## GET https://consent.cookiebot.com/uc.js
+  · llamadas: 3
+  · status:   [200]
+  · query:    cbid=808f644f-08f1-406e-88fa-635d5c349664&implementation=gtm&consentmode-dataredaction=dynamic&georegions=%7B%27region%27%3A%27BR%27%2C%27cbid%27%3A%272aa47016-2a34-48eb-9cfe-7f0ccfcc9c2f%27%7D%2C%7B%
+
+## GET https://consentcdn.cookiebot.com/consentconfig/808f644f-08f1-406e-88fa-635d5c349664/settings.json
+  · llamadas: 3
+  · status:   [200]
+  · keys:     ['widget', 'twipla']
+  · preview:  {"widget": {"enabled": true, "position": {"position": "bottom-left", "distanceVerticalPx": 12, "distanceHorizontalPx": 12}, "theme": {"closed": {"backgroundColor": "#FFFFFF", "foregroundColor": "#141414"}, "opened": {"backgroundColor": "#ffffff", "foregroundColor": "#2a2c32", "highlightColor": "#0ba3ad", "shadeColor": "#EEEEEE", "changeBackgroundColor": "#2a2c32", "changeTextColor": "#ffffff", "changeBorderColor": "#2a2c32", "withdrawBackgroundColor": "#FFFFFF", "withdrawTextColor": "#2a2c32", "withdrawBorderColor": "#2a2c32", "detailsBackgroundColor": "#EEEEEE"}}, "content": {"cultures": ["en
+
+## GET https://consentcdn.cookiebot.com/consentconfig/808f644f-08f1-406e-88fa-635d5c349664/state.js
+  · llamadas: 3
+  · status:   [200]
+
+## GET https://consentcdn.cookiebot.com/sdk/bc-v4.min.html
+  · llamadas: 3
+  · status:   [200]
+
+## GET https://ct.pinterest.com/ct.html
+  · llamadas: 3
+  · status:   [200]
+
+## GET https://ct.pinterest.com/user/
+  · llamadas: 3
+  · status:   [200]
+  · query:    tid=2616981707250&pd=%7B%22np%22%3A%22gtm%22%2C%22gtm_version%22%3A%22legacy%22%2C%22pin_unauth%22%3A%22dWlkPVpUQXdZbUZtTkdRdFpUazBOUzAwTkdJMUxXRXlaV1V0TmprMVlqSmlNelUwWXpoaQ%22%7D&cb=1778183797152&de
+  · keys:     ['aemEnabled', 'aemFnLnEnabled', 'aemPhEnabled', 'aemGeEnabled', 'aemDbEnabled', 'aemLocEnabled', 'aemExternalIdEnabled', 'ctEpikIframeEnabled', 'chromeNewUserAgentEnabled', 'isEu', 'isUtilizingAdvertiser1pEnabled', 'mdFrequency', 'piaaEndPoint', 'noCodeCapiDomains']
+  · preview:  {"aemEnabled": true, "aemFnLnEnabled": false, "aemPhEnabled": false, "aemGeEnabled": false, "aemDbEnabled": false, "aemLocEnabled": false, "aemExternalIdEnabled": false, "ctEpikIframeEnabled": true, "chromeNewUserAgentEnabled": true, "isEu": true, "isUtilizingAdvertiser1pEnabled": true, "mdFrequency": 0.0, "piaaEndPoint": "", "noCodeCapiDomains": []}
+
+## GET https://ct.pinterest.com/v3/
+  · llamadas: 3
+  · status:   [200]
+  · query:    tid=2616981707250&pd=%7B%22np%22%3A%22gtm%22%2C%22gtm_version%22%3A%22legacy%22%2C%22pin_unauth%22%3A%22dWlkPVpUQXdZbUZtTkdRdFpUazBOUzAwTkdJMUxXRXlaV1V0TmprMVlqSmlNelUwWXpoaQ%22%7D&event=init&ad=%7B%2
+
+## GET https://d.adroll.com/cm/b/out
+  · llamadas: 3
+  · status:   [302]
+  · query:    af0=62083305&adroll_fpc=bef762f9095a32ce37e16e336bbc93cf-1778183797203&pv=13211272714.256947&arrfrr=https%3A%2F%2Fbooksy.com%2Fpro%2Fes-es%2F75868%2Fcalendar%3Fdate%3D2026-05-07%26view%3Dday%26staffer
+
+## GET https://d.adroll.com/cm/bombora/out
+  · llamadas: 3
+  · status:   [302]
+  · query:    af0=62083305&adroll_fpc=bef762f9095a32ce37e16e336bbc93cf-1778183797203&pv=13211272714.256947&arrfrr=https%3A%2F%2Fbooksy.com%2Fpro%2Fes-es%2F75868%2Fcalendar%3Fdate%3D2026-05-07%26view%3Dday%26staffer
+
+## GET https://d.adroll.com/cm/experian/out
+  · llamadas: 3
+  · status:   [302]
+  · query:    af0=62083305&adroll_fpc=bef762f9095a32ce37e16e336bbc93cf-1778183797203&pv=13211272714.256947&arrfrr=https%3A%2F%2Fbooksy.com%2Fpro%2Fes-es%2F75868%2Fcalendar%3Fdate%3D2026-05-07%26view%3Dday%26staffer
+
+## GET https://d.adroll.com/cm/eyeota/out
+  · llamadas: 3
+  · status:   [302]
+  · query:    af0=62083305&adroll_fpc=bef762f9095a32ce37e16e336bbc93cf-1778183797203&pv=13211272714.256947&arrfrr=https%3A%2F%2Fbooksy.com%2Fpro%2Fes-es%2F75868%2Fcalendar%3Fdate%3D2026-05-07%26view%3Dday%26staffer
+
+## GET https://d.adroll.com/cm/g/in
+  · llamadas: 3
+  · status:   [200]
+  · query:    google_error=3
+
+## GET https://d.adroll.com/cm/g/out
+  · llamadas: 3
+  · status:   [302]
+  · query:    af0=62083305&adroll_fpc=bef762f9095a32ce37e16e336bbc93cf-1778183797203&pv=13211272714.256947&arrfrr=https%3A%2F%2Fbooksy.com%2Fpro%2Fes-es%2F75868%2Fcalendar%3Fdate%3D2026-05-07%26view%3Dday%26staffer
+
+## GET https://d.adroll.com/cm/index/out
+  · llamadas: 3
+  · status:   [302]
+  · query:    af0=62083305&adroll_fpc=bef762f9095a32ce37e16e336bbc93cf-1778183797203&pv=13211272714.256947&arrfrr=https%3A%2F%2Fbooksy.com%2Fpro%2Fes-es%2F75868%2Fcalendar%3Fdate%3D2026-05-07%26view%3Dday%26staffer
+
+## GET https://d.adroll.com/cm/l/out
+  · llamadas: 3
+  · status:   [200]
+  · query:    af0=62083305&adroll_fpc=bef762f9095a32ce37e16e336bbc93cf-1778183797203&pv=13211272714.256947&arrfrr=https%3A%2F%2Fbooksy.com%2Fpro%2Fes-es%2F75868%2Fcalendar%3Fdate%3D2026-05-07%26view%3Dday%26staffer
+
+## GET https://d.adroll.com/cm/n/out
+  · llamadas: 3
+  · status:   [302]
+  · query:    af0=62083305&adroll_fpc=bef762f9095a32ce37e16e336bbc93cf-1778183797203&pv=13211272714.256947&arrfrr=https%3A%2F%2Fbooksy.com%2Fpro%2Fes-es%2F75868%2Fcalendar%3Fdate%3D2026-05-07%26view%3Dday%26staffer
+
+## GET https://d.adroll.com/cm/o/out
+  · llamadas: 3
+  · status:   [302]
+  · query:    af0=62083305&adroll_fpc=bef762f9095a32ce37e16e336bbc93cf-1778183797203&pv=13211272714.256947&arrfrr=https%3A%2F%2Fbooksy.com%2Fpro%2Fes-es%2F75868%2Fcalendar%3Fdate%3D2026-05-07%26view%3Dday%26staffer
+
+## GET https://d.adroll.com/cm/outbrain/out
+  · llamadas: 3
+  · status:   [302]
+  · query:    af0=62083305&adroll_fpc=bef762f9095a32ce37e16e336bbc93cf-1778183797203&pv=13211272714.256947&arrfrr=https%3A%2F%2Fbooksy.com%2Fpro%2Fes-es%2F75868%2Fcalendar%3Fdate%3D2026-05-07%26view%3Dday%26staffer
+
+## GET https://d.adroll.com/cm/pubmatic/out
+  · llamadas: 3
+  · status:   [302]
+  · query:    af0=62083305&adroll_fpc=bef762f9095a32ce37e16e336bbc93cf-1778183797203&pv=13211272714.256947&arrfrr=https%3A%2F%2Fbooksy.com%2Fpro%2Fes-es%2F75868%2Fcalendar%3Fdate%3D2026-05-07%26view%3Dday%26staffer
+
+## GET https://d.adroll.com/cm/taboola/out
+  · llamadas: 3
+  · status:   [302]
+  · query:    af0=62083305&adroll_fpc=bef762f9095a32ce37e16e336bbc93cf-1778183797203&pv=13211272714.256947&arrfrr=https%3A%2F%2Fbooksy.com%2Fpro%2Fes-es%2F75868%2Fcalendar%3Fdate%3D2026-05-07%26view%3Dday%26staffer
+
+## GET https://d.adroll.com/cm/triplelift/out
+  · llamadas: 3
+  · status:   [302]
+  · query:    af0=62083305&adroll_fpc=bef762f9095a32ce37e16e336bbc93cf-1778183797203&pv=13211272714.256947&arrfrr=https%3A%2F%2Fbooksy.com%2Fpro%2Fes-es%2F75868%2Fcalendar%3Fdate%3D2026-05-07%26view%3Dday%26staffer
+
+## GET https://d.adroll.com/cm/x/out
+  · llamadas: 3
+  · status:   [302]
+  · query:    af0=62083305&adroll_fpc=bef762f9095a32ce37e16e336bbc93cf-1778183797203&pv=13211272714.256947&arrfrr=https%3A%2F%2Fbooksy.com%2Fpro%2Fes-es%2F75868%2Fcalendar%3Fdate%3D2026-05-07%26view%3Dday%26staffer
+
+## GET https://d.adroll.com/consent/check/JQHLCV6BJ5ABXF2R42TQIW
+  · llamadas: 3
+  · status:   [200]
+  · query:    pv=13211272714.256947&arrfrr=https%3A%2F%2Fbooksy.com%2Fpro%2Fes-es%2F75868%2Fcalendar%3Fdate%3D2026-05-07%26view%3Dday%26staffers%3Dworking&ats1=manual&_s=34ea278d294b3c261421232d528a94cf&_b=2
+
+## GET https://d.adroll.com/segment/JQHLCV6BJ5ABXF2R42TQIW/KPNJO2UNQZHZNPJP67VELG
+  · llamadas: 3
+  · status:   [200]
+  · query:    af0=62083305&adroll_fpc=bef762f9095a32ce37e16e336bbc93cf-1778183797203&pv=13211272714.256947&arrfrr=https%3A%2F%2Fbooksy.com%2Fpro%2Fes-es%2F75868%2Fcalendar%3Fdate%3D2026-05-07%26view%3Dday%26staffer
+
+## GET https://dsum-sec.casalemedia.com/rum
+  · llamadas: 4
+  · status:   [200, 302]
+  · query:    cm_dsp_id=105&external_user_id=ZGQ1ZTJjNmIxY2FiYzA0YjRjNDBiMTAyYTM4MzBlZmE&expiration=1809719797
+
+## GET https://dx.mountain.com/spx
+  · llamadas: 11
+  · status:   [200]
+  · query:    dxver=4.0.0&shaid=62792&tdr=&plh=https%3A%2F%2Fbooksy.com%2Fpro%2Fes-es%2F75868%2Fcalendar%3Fdate%3D2026-05-07%26view%3Dday%26staffers%3Dworking&cb=129140163
+
+## GET https://eb2.3lift.com/xuid
+  · llamadas: 3
+  · status:   [200]
+  · query:    mid=4714&xuid=ZGQ1ZTJjNmIxY2FiYzA0YjRjNDBiMTAyYTM4MzBlZmE&dongle=c85e
+
+## GET https://es.booksy.com/core/v2/business_api/me/businesses
+  · llamadas: 3
+  · status:   [200]
+  · keys:     ['businesses', 'businesses_per_page', 'businesses_count']
+  · preview:  {"businesses": [{"id": 75868, "name": "Natalia Rueda Estudio De Belleza", "active": true, "location": {"address": "Avenida Virgen de Lidón, 12", "city": "Castellón", "zipcode": "12003"}, "status": "P", "deletion_requested": null}], "businesses_per_page": 30, "businesses_count": 1}
+
+## GET https://es.booksy.com/core/v2/business_api/me/businesses/75868
+  · llamadas: 3
+  · status:   [200]
+  · keys:     ['business', 'current_staffer', 'service_color_palette']
+  · preview:  {"business": {"active": true, "active_appliances_count": 3, "active_from": "2023-08-30T22:52:21.474707Z", "active_staffers_count": 2, "active_till": null, "alert_phone": "", "bank_account_number": "", "bank_account_type": "", "blocked_hours": [], "booking_max_lead_time": {"months": 3}, "booking_max_modification_time": {"days": 1}, "booking_min_lead_time": {"minutes": 30}, "booking_mode": "A", "booking_policy": "Changes allowed up to 1 Días before visit", "boost_payment_source": "B", "boost_status": "D", "categories": [39, 209, 41, 40, 245, 42, 43, 242, 201, 37], "cover_photo": "https://d375139
+
+## GET https://es.booksy.com/core/v2/business_api/me/businesses/75868/appointments/251560312/
+  · llamadas: 1
+  · status:   [200]
+  · keys:     ['appointment', 'customer', 'physio_visit_redirect']
+  · preview:  {"appointment": {"is_deposit_available": false, "partner_app_data": {}, "traveling": null, "consent_forms": [], "appointment_uid": 251560312, "_version": 1774965190949, "customer": {"id": 13236863, "mode": "customer-card"}, "business_note": "Sesion 3", "business_secret_note": "", "subbookings": [{"partner_app_data": {}, "booked_from": "2026-05-12T10:00", "booked_till": "2026-05-12T11:15", "staffer_id": 112530, "autoassigned_staffer_id": null, "appliance_id": 209133, "service_variant": {"id": 1221334, "version": 3, "mode": "variant"}, "addons": [], "combo_children": [], "is_staffer_requested_by
+
+## GET https://es.booksy.com/core/v2/business_api/me/businesses/75868/billing/total_overdue
+  · llamadas: 3
+  · status:   [404]
+
+## GET https://es.booksy.com/core/v2/business_api/me/businesses/75868/calendar
+  · llamadas: 3
+  · status:   [200]
+  · query:    start_date=2026-05-07&end_date=2026-05-07&include_unconfirmed=true&version=3&resources_per_page=5
+  · keys:     ['bookings', 'reservations', 'time_offs', 'resources', 'resources_per_page', 'resources_count', 'start_date', 'end_date', 'business_version', 'open_hours_customizations', 'agenda', 'timestamp', 'business_local_time']
+  · preview:  {"bookings": {"168461991": {"id": 168461991, "_version": 1778151960195, "partner_app_data": {}, "type": "B", "status": "F", "multibooking": {"id": 253853928, "_version": 1778151960195}, "appointment_uid": 253853928, "repeating": {"id": 1068846}, "booked_from": "2026-05-07T12:30", "booked_till": "2026-05-07T13:05", "updated_epoch": 1778151960, "resources": [{"id": 116037}], "resource_ids": null, "combo_parent_id": null, "service": {"id": 664836, "name": "Presoterapia Bono Pagado", "color": 10, "service_category_id": 58423, "variant_label": ""}, "actions": {"cancel": false, "cancel_no_show": fal
+
+## GET https://es.booksy.com/core/v2/business_api/me/businesses/75868/calendar/banners/
+  · llamadas: 3
+  · status:   [200]
+  · keys:     ['banner', 'additional_data']
+  · preview:  {"banner": null, "additional_data": {}}
+
+## GET https://es.booksy.com/core/v2/business_api/me/businesses/75868/calendar/splash/
+  · llamadas: 3
+  · status:   [200]
+  · keys:     ['splash']
+  · preview:  {"splash": null}
+
+## GET https://es.booksy.com/core/v2/business_api/me/businesses/75868/categories
+  · llamadas: 3
+  · status:   [200]
+  · keys:     ['categories', 'categories_per_page', 'categories_count']
+  · preview:  {"categories": [{"biz_order": null, "category_utt": 12, "cover": "https://static.booksy.com/static/live/covers/make_up.jpg", "emoji": null, "f_order": 7, "featured": true, "full_name": "Maquillaje", "has_active_businesses": true, "has_online_services": false, "has_subcategories": false, "hide_on_home": false, "id": 37, "internal_name": "Make-up", "keywords": ["everyday wear make-up", "natural looking make-up", "dramatic make-up", "wedding make-up", "permanent make-up", "photo shoot make-up", "film/tv make-up"], "m_order": 12, "name": "Maquillaje", "order": 8, "parent": null, "placeholder": "ht
+
+## GET https://es.booksy.com/core/v2/business_api/me/businesses/75868/customers/13236863/bookings
+  · llamadas: 2
+  · status:   [200]
+  · query:    page=1&per_page=20&inlcude_extra_bookings=true&state=active
+  · keys:     ['count', 'bookings', 'page', 'per_page']
+  · preview:  {"count": 2, "bookings": [{"id": 165938113, "appointment_uid": 251560312, "type": "B", "_version": 1774965190949, "booked_from": "2026-05-12T10:00", "booked_till": "2026-05-12T11:15", "updated": "2026-03-31T15:53", "resources": [{"partner_app_data": {}, "id": 112530, "type": "S", "name": "Natalia ", "active": true, "visible": true, "description": null, "position": "", "staff_user_exists": true, "is_invited": false, "invited": null}, {"partner_app_data": {}, "id": 209133, "type": "R", "name": "L, J y S", "active": true, "visible": true, "description": "", "position": "", "staff_user_exists": fa
+
+## GET https://es.booksy.com/core/v2/business_api/me/businesses/75868/customers/13236863/buyers/
+  · llamadas: 1
+  · status:   [200]
+  · keys:     ['buyers']
+  · preview:  {"buyers": []}
+
+## GET https://es.booksy.com/core/v2/business_api/me/businesses/75868/hints/
+  · llamadas: 3
+  · status:   [200]
+  · keys:     ['avatar', 'hints']
+  · preview:  {"avatar": "https://d375139ucebi94.cloudfront.net/es/business_category_avatars/none-d44fa03c1a844898b7d8ce7ccfc1e782.jpg", "hints": []}
+
+## GET https://es.booksy.com/core/v2/business_api/me/businesses/75868/notification_list/active/
+  · llamadas: 3
+  · status:   [200]
+  · query:    page=1&per_page=20
+  · keys:     ['count', 'page', 'per_page', 'notifications']
+  · preview:  {"count": 0, "page": 1, "per_page": 20, "notifications": []}
+
+## GET https://es.booksy.com/core/v2/business_api/me/businesses/75868/notification_list/new/
+  · llamadas: 5
+  · status:   [200]
+  · query:    page=1&per_page=20
+  · keys:     ['count', 'page', 'per_page', 'notifications']
+  · preview:  {"count": 0, "page": 1, "per_page": 20, "notifications": []}
+
+## GET https://es.booksy.com/core/v2/business_api/me/businesses/75868/pos/
+  · llamadas: 3
+  · status:   [200]
+  · keys:     ['pos']
+  · preview:  {"pos": {"tax_rates": [{"id": 375247, "rate": null, "default_for_service": false, "default_for_product": false}, {"id": 375251, "rate": "4.00", "default_for_service": false, "default_for_product": false}, {"id": 375250, "rate": "7.00", "default_for_service": false, "default_for_product": false}, {"id": 375249, "rate": "10.00", "default_for_service": false, "default_for_product": false}, {"id": 375248, "rate": "21.00", "default_for_service": true, "default_for_product": true}], "payment_types": [{"id": 1592192, "label": "Tap to Pay", "code": "tap_to_pay", "is_offline": false, "editable": true, 
+
+## GET https://es.booksy.com/core/v2/business_api/me/businesses/75868/resources
+  · llamadas: 3
+  · status:   [200]
+  · keys:     ['resources', 'resources_per_page', 'resources_count']
+  · preview:  {"resources": [{"id": 112530, "name": "Natalia ", "type": "S", "description": null, "visible": true, "staff_email": "nataliarueda.lidon@hotmail.com", "staff_cell_phone": "", "staff_cell_phone_with_prefix": "", "staff_has_push": true, "staff_access_level": "owner", "position": "", "is_current_user": false, "invited": null, "is_invited": false, "staff_user_exists": true, "partner_app_data": {}, "has_store_available": false}, {"id": 116037, "name": "PRESOTERAPIA", "type": "R", "description": "", "visible": true, "staff_email": "", "staff_cell_phone": "", "staff_cell_phone_with_prefix": "", "staff
+
+## GET https://es.booksy.com/core/v2/business_api/me/businesses/75868/service_categories
+  · llamadas: 3
+  · status:   [200]
+  · query:    with_combos=true
+  · keys:     ['service_categories', 'service_type_marketing']
+  · preview:  {"service_categories": [{"name": "No categorizado", "show_first": -1, "services": []}, {"id": 58419, "name": "OFERTAS 🤩", "order": 1, "show_first": -1, "services": [{"id": 664831, "name": "CLIENTES VIP", "order": 0, "description": "Tarjeta de regalo obsequio del centro para clientes VIP", "description_type": "M", "padding_type": "", "padding_time": 0, "gap_time": 0, "note_to_customer": null, "resources": [209133, 112530], "tax_rate": null, "parallel_clients": 1, "wordcloud": null, "color": 4, "variants": [{"id": 1225096, "type": "V", "price": null, "duration": 30, "time_slot_interval": 15, "ga
+
+## GET https://es.booksy.com/core/v2/business_api/me/businesses/75868/wait_list/
+  · llamadas: 9
+  · status:   [200]
+  · query:    start_date=2026-05-07&end_date=2026-05-07
+  · keys:     ['results']
+  · preview:  {"results": []}
+
+## GET https://es.booksy.com/core/v2/business_api/me/iterable/
+  · llamadas: 3
+  · status:   [200]
+  · keys:     ['token']
+  · preview:  {"token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6ImluZm9AaGVsbG9zZW9zZW0uY29tIiwiaWF0IjoxNzc4MTgzNzk4LCJleHAiOjE3NzgyNzAxOTh9.m-RM753h39y_FF76dIeWVFefQ9_AEkzom2MlnIuJiiA"}
+
+## GET https://es.booksy.com/core/v2/routing/server_time/
+  · llamadas: 3
+  · status:   [200]
+  · keys:     ['iso_8601_utc', 'iso_8601_tz']
+  · preview:  {"iso_8601_utc": "2026-05-07T19:56:39.007970Z", "iso_8601_tz": "2026-05-07T19:56:39.797+0000"}
+
+## GET https://fscdn.eppo.cloud/api/flag-config/v1/config
+  · llamadas: 5
+  · status:   [200]
+  · query:    apiKey=-05ENfZ3cBNVVlyIG4t0tzgrWqP0l_1c_LGexRuK6v0&sdkName=js-client-sdk&sdkVersion=3.0.2
+  · keys:     ['format', 'environment', 'createdAt', 'flags']
+  · preview:  {"format": "CLIENT", "environment": {"name": "Production"}, "createdAt": "2026-05-07T15:56:27.323Z", "flags": {"a12095d2c4fc792002186d71fde16ac8": {"entityId": 491, "key": "a12095d2c4fc792002186d71fde16ac8", "enabled": true, "variationType": "JSON", "totalShards": 10000, "variations": {"b2Zm": {"key": "b2Zm", "value": "eyJtYXhfYXR0ZW1wdHMiOiAwLCAid2luZG93X2hvdXJzIjogMH0="}, "My11cGRhdGVzLXBlci0yNC1ocnM=": {"key": "My11cGRhdGVzLXBlci0yNC1ocnM=", "value": "ewogICJtYXhfYXR0ZW1wdHMiOiAzLAogICJ3aW5kb3dfaG91cnMiOiAyNAp9"}}, "allocations": [{"key": "YWxsb2NhdGlvbi0xMTAyODM=", "doLog": true, "startAt"
+
+## GET https://gs.mountain.com/gs
+  · llamadas: 1
+  · status:   [200]
+
+## GET https://image2.pubmatic.com/AdServer/Pug
+  · llamadas: 3
+  · status:   [200]
+  · query:    vcode=bz0yJnR5cGU9MSZjb2RlPTMzMDYmdGw9MTI5NjAw&piggybackCookie=ZGQ1ZTJjNmIxY2FiYzA0YjRjNDBiMTAyYTM4MzBlZmE&gdpr=1&gdpr_consent=BOOoKswOOoKswA2ABBENAkwAAAAXyACACYAIIA
+
+## GET https://js.hcaptcha.com/1/api.js
+  · llamadas: 3
+  · status:   [200]
+  · query:    render=explicit&onload=__hCaptchaOnload&recaptchacompat=off
+
+## GET https://js.stripe.com/basil/stripe.js
+  · llamadas: 3
+  · status:   [200]
+
+## GET https://js.stripe.com/terminal/v1
+  · llamadas: 3
+  · status:   [200]
+
+## GET https://js.stripe.com/v3/fingerprinted/js/m-outer-15a2b40a058ddff1cffdb63779fe3de1.js
+  · llamadas: 3
+  · status:   [200]
+
+## GET https://js.stripe.com/v3/m-outer-3437aaddcdf6922d623e172c2d6f9278.html
+  · llamadas: 3
+  · status:   [200]
+
+## GET https://m.stripe.network/inner.html
+  · llamadas: 3
+  · status:   [200]
+
+## GET https://m.stripe.network/out-4.5.45.js
+  · llamadas: 3
+  · status:   [200]
+
+## GET https://ml314.com/utsync.ashx
+  · llamadas: 3
+  · status:   [200]
+  · query:    et=0&eid=92980&fp=dd5e2c6b1cabc04b4c40b102a3830efa&gdpr=1&gdpr_consent=
+
+## GET https://pg.feroot.com/v1/bundle/682836dd-051a-4852-b14b-3df25db1ce14
+  · llamadas: 3
+  · status:   [200]
+
+## GET https://pixel-config.reddit.com/pixels/a2_dmy3svkh4z36/config
+  · llamadas: 3
+  · status:   [200]
+  · keys:     ['aam']
+  · preview:  {"aam": {}}
+
+## GET https://pixel.rubiconproject.com/tap.php
+  · llamadas: 3
+  · status:   [204]
+  · query:    v=194538&nid=3644&put=ZGQ1ZTJjNmIxY2FiYzA0YjRjNDBiMTAyYTM4MzBlZmE&expires=365&gdpr=1&gdpr_consent=
+
+## GET https://pixel.tapad.com/idsync/ex/receive
+  · llamadas: 3
+  · status:   [200, 302]
+  · query:    partner_id=3521&partner_device_id=ZGQ1ZTJjNmIxY2FiYzA0YjRjNDBiMTAyYTM4MzBlZmE&gdpr=1&gdpr_consent=
+
+## GET https://pixel.tapad.com/idsync/ex/receive/check
+  · llamadas: 1
+  · status:   [200]
+  · query:    partner_id=3521&partner_device_id=ZGQ1ZTJjNmIxY2FiYzA0YjRjNDBiMTAyYTM4MzBlZmE&gdpr=1&gdpr_consent=
+
+## GET https://ps.eyeota.net/match
+  · llamadas: 3
+  · status:   [200]
+  · query:    bid=d9gd6vu&uid=dd5e2c6b1cabc04b4c40b102a3830efa&gdpr=1&gdpr_consent=
+
+## GET https://px.mountain.com/st
+  · llamadas: 12
+  · status:   [200]
+  · query:    ga_tracking_id=G-7F9B7WXS28%3BG-CBN3D8S29F&ga_client_id=1252818570.1778183486&shpt=Booksy%20Biz&dcm_cid=1252818570.1778183486&available_ga=%5B%7B%22id%22%3A%22G-7F9B7WXS28%22%2C%22sess_id%22%3A%221778
+
+## GET https://q.quora.com/_/ad/f42f874700c8477b8d82a68b64eb5716/pixel
+  · llamadas: 14
+  · status:   [200]
+  · query:    tag=ViewContent&i=gtm&u=https%3A%2F%2Fbooksy.com%2Fpro%2Fes-es%2F75868%2Fcalendar%3Fdate%3D2026-05-07%26view%3Dday%26staffers%3Dworking
+
+## GET https://rec.smartlook.com/es6/init.9207427f95fa799d6604.js
+  · llamadas: 3
+  · status:   [200]
+
+## GET https://rec.smartlook.com/recorder.js
+  · llamadas: 3
+  · status:   [200]
+
+## GET https://route.booksy.com/config
+  · llamadas: 3
+  · status:   [200]
+  · query:    country=es
+  · keys:     ['brand', 'deployment_level', 'marketplace_url', 'marketplace_url_with_default_locale', 'web-biz', 'web-biz20', 'web-user-reset', 'frontdesk_url', 'widget', 'widget_2021', 'js-utils', 'public_api', 'master', 'elearning_web', 'elearning', 'gdpr', 'gdpr_annex', 'stripe_order_url', 'stripe_public_key', 'business_demo']
+  · preview:  {"brand": "booksy", "deployment_level": "live", "marketplace_url": "https://booksy.com/", "marketplace_url_with_default_locale": "https://booksy.com/es-es/", "web-biz": "https://booksy.com/biz-app/", "web-biz20": "https://booksy.com/biz-app/", "web-user-reset": "https://booksy.com/user-reset/", "frontdesk_url": "https://booksy.com/pro/", "widget": "https://booksy.com/widget/", "widget_2021": "https://booksy.com/widget-2021/", "js-utils": "", "public_api": {"main_url": "https://es.booksy.com//public-api/es/", "oauth2_authorize_url": "https://es.booksy.com//public-api/es/oauth2/authorize/", "oau
+
+## GET https://s.adroll.com/j/JQHLCV6BJ5ABXF2R42TQIW/roundtrip.js
+  · llamadas: 3
+  · status:   [200]
+
+## GET https://s.adroll.com/j/sendrolling.js
+  · llamadas: 3
+  · status:   [200]
+
+## GET https://s.pinimg.com/ct/core.js
+  · llamadas: 3
+  · status:   [200]
+
+## GET https://s.pinimg.com/ct/lib/main.8bbbbe54.js
+  · llamadas: 3
+  · status:   [200]
+
+## GET https://sc-static.net/scevent.min.js
+  · llamadas: 3
+  · status:   [200]
+
+## GET https://scripts.clarity.ms/0.8.59/clarity.js
+  · llamadas: 3
+  · status:   [200]
+
+## GET https://snap.licdn.com/li.lms-analytics/insight.min.js
+  · llamadas: 3
+  · status:   [200]
+
+## GET https://survey.survicate.com/workspaces/ad36a809f892895bc5fb0836c95f482d/web_surveys.json
+  · llamadas: 3
+  · status:   [200]
+  · keys:     ['flags', 'surveys', 'themes', 'permissions', 'audiences', 'integrations', 'installing', 'targeting_events', 'targeting_events_enabled', 'translations']
+  · preview:  {"flags": {"async_consumers": true, "disable_sensitive_data_persistence": false, "enforce_user_authentication": false, "backend_targeting_enabled": true}, "surveys": [{"id": "82d039dfbc55ac2a", "activated": true, "name": "marketplace(-next) experience [test survey]", "type": "WidgetSurvey", "points": [{"id": 3384677, "type": "SurveyQuestion", "answer_type": "rating", "content": "How would you rate your experience with new marketplace app.?", "description": "", "settings": {"shape": "stars", "text_on_the_left": "Very dissatisfying", "text_on_the_right": "Very satisfying", "mandatory": true, "ma
+
+## GET https://sync.outbrain.com/cookie-sync
+  · llamadas: 3
+  · status:   [200]
+  · query:    p=adroll&uid=ZGQ1ZTJjNmIxY2FiYzA0YjRjNDBiMTAyYTM4MzBlZmE&gdpr=1&gdpr_consent=&us_privacy=1---
+
+## GET https://sync.taboola.com/sg/adroll-network/1/rtb-h
+  · llamadas: 3
+  · status:   [204]
+  · query:    taboola_hm=ZGQ1ZTJjNmIxY2FiYzA0YjRjNDBiMTAyYTM4MzBlZmE
+
+## GET https://tr.snapchat.com/cm/i
+  · llamadas: 3
+  · status:   [200]
+  · query:    pid=baa546ea-4893-4e13-b773-02a0aef9ab53&u_scsid=5a14417a-e117-4b4a-a2d3-6e47fc670e7a&u_sclid=81755878-a00a-4aa2-949e-71b40e82ab8b
+
+## GET https://tr.snapchat.com/config/com/baa546ea-4893-4e13-b773-02a0aef9ab53.js
+  · llamadas: 3
+  · status:   [200]
+  · query:    v=3.56.1-2604231811
+
+## GET https://tr.snapchat.com/p
+  · llamadas: 3
+  · status:   [200]
+  · query:    pid=baa546ea-4893-4e13-b773-02a0aef9ab53&ev=PAGE_VIEW&intg=gtm&pids=baa546ea-4893-4e13-b773-02a0aef9ab53&u_c1=6c748415-b91c-4785-b768-60bee4c64d51&cdid=%40-227fcdb9-283b-470b-bc6f-17b31da46bf3&u_sclid
+
+## GET https://us-u.openx.net/w/1.0/sd
+  · llamadas: 3
+  · status:   [200]
+  · query:    id=537103138&val=dd5e2c6b1cabc04b4c40b102a3830efa&gdpr=1&gdpr_consent=
+
+## GET https://web-gateway.booksy.com/index.html
+  · llamadas: 3
+  · status:   [200]
+
+## GET https://websdk.appsflyersdk.com/
+  · llamadas: 3
+  · status:   [200]
+  · query:    st=banners,pba&
+
+## GET https://www.clarity.ms/tag/uet/343124268
+  · llamadas: 3
+  · status:   [200]
+  · query:    insights=1
+
+## GET https://www.facebook.com/privacy_sandbox/pixel/register/trigger/
+  · llamadas: 4
+  · status:   [200]
+  · query:    id=1960337004200964&ev=PageView&dl=https%3A%2F%2Fbooksy.com%2Fpro%2Fes-es%2F75868%2Fcalendar%3Fdate%3Dtoday%26view%3Dday%26staffers%3Dworking&rl=&if=false&ts=1778183796242&sw=1440&sh=900&ncud[external
+
+## GET https://www.google.es/ads/ga-audiences
+  · llamadas: 1
+  · status:   [200]
+  · query:    v=1&t=sr&slf_rd=1&_r=4&tid=G-7F9B7WXS28&cid=1252818570.1778183486&gtm=45je6560v883401454z876058801za20gzb76058801zd76058801&rcb=5&aip=1&uid=es-2282609&dma=1&dma_cps=a&gcs=G111&gcd=13r3r3r2r5l1&npa=0&f
+
+## GET https://www.redditstatic.com/ads/pixel.js
+  · llamadas: 3
+  · status:   [200]
+
+## GET https://x.bidswitch.net/sync
+  · llamadas: 3
+  · status:   [200]
+  · query:    dsp_id=44&user_id=ZGQ1ZTJjNmIxY2FiYzA0YjRjNDBiMTAyYTM4MzBlZmE
+
+## POST https://analytics.tiktok.com/api/v2/monitor
+  · llamadas: 41
+  · status:   [200]
+
+## POST https://analytics.tiktok.com/api/v2/pixel
+  · llamadas: 16
+  · status:   [200]
+
+## POST https://analytics.tiktok.com/api/v2/pixel/act
+  · llamadas: 6
+  · status:   [200]
+
+## POST https://analytics.tiktok.com/api/v2/pixel/inter
+  · llamadas: 5
+  · status:   [200]
+
+## POST https://api.iterable.com/api/users/update
+  · llamadas: 3
+  · status:   [200]
+  · keys:     ['msg', 'code', 'params']
+  · preview:  {"msg": "User successfully created/updated.", "code": "Success", "params": null}
+
+## POST https://api2.branch.io/v1/pageview
+  · llamadas: 3
+  · status:   [200]
+  · keys:     ['branch_view_enabled']
+  · preview:  {"branch_view_enabled": true}
+
+## POST https://bat.bing.com/actionp/0
+  · llamadas: 6
+  · status:   [204]
+  · query:    ti=343124268&tm=gtm002&Ver=2&mid=8a81c20c-a197-49d9-94fe-ce74e18ef646&bo=1&evt=consent&src=update&cdb=AQIT&asc=G
+
+## POST https://browser-intake-datadoghq.eu/api/v2/rum
+  · llamadas: 97
+  · status:   [202]
+  · query:    ddsource=browser&ddtags=sdk_version%3A5.28.1%2Capi%3Abeacon%2Cenv%3Aprod%2Cservice%3Aweb-frontdesk%2Cversion%3A0.0.0-semantically-released&dd-api-key=pub26a02a06b48fbf4e291514a86a440c89&dd-evp-origin-
+  · keys:     ['request_id']
+  · preview:  {"request_id": "4af541f6-7efe-46d5-88ed-8ca208e7369e"}
+
+## POST https://es.booksy.com/core/v2/business_api/firestore/config/web/
+  · llamadas: 3
+  · status:   [201]
+  · keys:     ['token', 'config']
+  · preview:  {"token": "eyJhbGciOiAiUlMyNTYiLCAidHlwIjogIkpXVCIsICJraWQiOiAiOTc5NTU5ZGZkMGEyNGQzODdjOTI2ZGZiNjk4NmY0MDFiNTg2MzU5NCJ9.eyJpc3MiOiAicHJvdmlkZXItY2FsZW5kYXItZmlyZWJhc2VAcHJvdmlkZXItZmlyZXN0b3JlLXByZC5pYW0uZ3NlcnZpY2VhY2NvdW50LmNvbSIsICJzdWIiOiAicHJvdmlkZXItY2FsZW5kYXItZmlyZWJhc2VAcHJvdmlkZXItZmlyZXN0b3JlLXByZC5pYW0uZ3NlcnZpY2VhY2NvdW50LmNvbSIsICJhdWQiOiAiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCAidWlkIjogImNvbS1ib29rc3ktZXMtNjc1NTQwOSIsICJpYXQiOiAxNzc4MTgzNzk3LCAiZXhwIjogMTc3ODE4NzM5NywgImNsYWltcyI6IHsiZXMiOiB7InVz
+
+## POST https://es.booksy.com/core/v2/zowie_jwt/
+  · llamadas: 3
+  · status:   [201]
+  · query:    new_zowie=1
+  · keys:     ['token', 'conversation_id', 'user_id', 'instance_id', 'chat_host']
+  · preview:  {"token": "eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiI2NzU1NDA5IiwiaWF0IjoxNzc4MTgzNzk5LCJmaXJzdE5hbWUiOiJIZWxsb3NlbyIsImxhc3ROYW1lIjoiXHVmZWZmIiwiZW1haWwiOiJpbmZvQGhlbGxvc2Vvc2VtLmNvbSIsImV4dHJhUGFyYW1zIjp7Im1lcmNoYW50SWQiOiI3NTg2OCIsInVzZXJJZCI6IjY3NTU0MDkiLCJjb3VudHJ5Q29kZSI6ImVzIiwiY29tcGFueU5hbWUiOiJOYXRhbGlhIFJ1ZWRhIEVzdHVkaW8gRGUgQmVsbGV6YSIsImNhdGVnb3J5IjoiTmFpbCBzYWxvbnMiLCJsZXZlbE9mQWNjZXNzIjoicmVjZXB0aW9uIiwiYWRtaW5TdGF0dXMiOiJQYWlkIEFjdGl2ZSIsInBheW1lbnRXaXRoIjoiQm9va3N5IEJpbGxpbmciLCJib29zdFN0YXR1cyI6IkRpc2FibGVkIiwibW9iaWxlUGF5bWVudHNTdGF0dXMiOiJFbmFibGVkIHBheSBieSBhcHAiLCJh
+
+## POST https://firestore.googleapis.com/google.firestore.v1.Firestore/Listen/channel
+  · llamadas: 9
+  · status:   [200]
+  · query:    VER=8&database=projects%2Fprovider-firestore-prd%2Fdatabases%2Fcom-booksy-es&RID=20389&CVER=22&X-HTTP-Session-Id=gsessionid&zx=4ap8lrjfgdwu&t=1
+
+## POST https://identitytoolkit.googleapis.com/v1/accounts:lookup
+  · llamadas: 6
+  · status:   [200]
+  · query:    key=AIzaSyCXO5uqinTX8jh8Wjx_mvdkFNVbGsCU0Ss
+  · keys:     ['kind', 'users']
+  · preview:  {"kind": "identitytoolkit#GetAccountInfoResponse", "users": [{"localId": "com-booksy-es-6755409", "validSince": "1777894697", "lastLoginAt": "1778183503448", "createdAt": "1777894697112", "customAuth": true, "lastRefreshAt": "2026-05-07T19:51:43.448Z"}]}
+
+## POST https://identitytoolkit.googleapis.com/v1/accounts:signInWithCustomToken
+  · llamadas: 3
+  · status:   [200]
+  · query:    key=AIzaSyCXO5uqinTX8jh8Wjx_mvdkFNVbGsCU0Ss
+  · keys:     ['kind', 'idToken', 'refreshToken', 'expiresIn', 'isNewUser']
+  · preview:  {"kind": "identitytoolkit#VerifyCustomTokenResponse", "idToken": "eyJhbGciOiJSUzI1NiIsImtpZCI6Ijg2OGU0YWNlMGI2NTE2ZDM2YjlmNTZkZThjZTQ5Nzg4ZmNjZGFjNDMiLCJ0eXAiOiJKV1QifQ.eyJlcyI6eyJ1c2VyX2lkIjo2NzU1NDA5LCJidXNpbmVzc2VzIjp7Ijc1ODY4Ijp7InN0YWZmZXJfaWQiOjI3MDE5NCwiYWNjZXNzX2xldmVsIjoiUkVDRVBUSU9OIiwicGVybWlzc2lvbl9vdmVycmlkZXMiOnsiY2FsZW5kYXIiOnRydWUsImNsaWVudF9pbmZvIjp0cnVlfX19fSwiaXNzIjoiaHR0cHM6Ly9zZWN1cmV0b2tlbi5nb29nbGUuY29tL3Byb3ZpZGVyLWZpcmVzdG9yZS1wcmQiLCJhdWQiOiJwcm92aWRlci1maXJlc3RvcmUtcHJkIiwiYXV0aF90aW1lIjoxNzc4MTgzNzk3LCJ1c2VyX2lkIjoiY29tLWJvb2tzeS1lcy02NzU1NDA5Iiwic3ViIjoiY29tLWJvb2t
+
+## POST https://in.eu2.segmentapis.com/v1/i
+  · llamadas: 3
+  · status:   [200]
+  · keys:     ['success']
+  · preview:  {"success": true}
+
+## POST https://m.stripe.com/6
+  · llamadas: 11
+  · status:   [200]
+  · keys:     ['muid', 'guid', 'sid']
+  · preview:  {"muid": "acf7cc44-c4c0-4f60-939d-c04cd0f7aba2e3267d", "guid": "f1f1dc7c-41bd-4d9e-ac9d-bb3c98228af627ff09", "sid": "193fcc7d-0b46-4d2d-8c42-0317232549e139b4c8"}
+
+## POST https://r.clarity.ms/collect
+  · llamadas: 32
+  · status:   [204]
+
+## POST https://region1.analytics.google.com/g/collect
+  · llamadas: 23
+  · status:   [204]
+  · query:    v=2&tid=G-7F9B7WXS28&gtm=45je6560v883401454za20gzb76058801zd76058801&_p=1778183796532&gcs=G111&gcd=13r3r3r2r5l1&npa=0&dma_cps=a&dma=1&gdid=dMWZhNz&_eu=EEAAAGQC&ae=a&are=1&cid=1252818570.1778183486&frm
+
+## POST https://respondent.survicate.com/workspaces/ad36a809f892895bc5fb0836c95f482d/targeting_event.json
+  · llamadas: 2
+  · status:   [200]
+  · preview:  {}
+
+## POST https://tr.snapchat.com/p
+  · llamadas: 16
+  · status:   [200]
+
+## POST https://tr6.snapchat.com/p
+  · llamadas: 3
+  · status:   [200]
+
+## POST https://wa.appsflyersdk.com/events
+  · llamadas: 3
+  · status:   [200]
+  · query:    site-id=be2a3250-bba9-4a62-baa1-fde5c0f8454f
+  · keys:     ['cookie', 'domain']
+  · preview:  {"cookie": "b1b6da5a-96ac-4823-8bfc-4fd1b1e187f4-p", "domain": ".booksy.com"}
+
+## Probables endpoints de citas
+  → GET https://booksy.com/pro/es-es/75868/calendar
+  → GET https://es.booksy.com/core/v2/business_api/me/businesses/75868/calendar/splash/
+  → GET https://es.booksy.com/core/v2/business_api/me/businesses/75868/calendar
+  → GET https://es.booksy.com/core/v2/business_api/me/businesses/75868/calendar/banners/
+  → GET https://es.booksy.com/core/v2/business_api/me/businesses/75868/appointments/251560312/
+  → GET https://es.booksy.com/core/v2/business_api/me/businesses/75868/customers/13236863/bookings

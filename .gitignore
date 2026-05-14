@@ -1,0 +1,28 @@
+# Secretos y entorno local
+.env
+.env.local
+tokens.json
+storage_state.json
+
+# Capturas de red (pueden incluir cookies o tokens)
+api_capture.json
+
+# Salidas con datos personales
+log/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# SO / IDE
+.DS_Store
+.idea/
+.vscode/
